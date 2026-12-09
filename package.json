@@ -2,7 +2,7 @@
   "name": "basalt-devtools",
   "displayName": "Basalt DevTools",
   "description": "Create, build, check and pack WebAssembly plugins for Basalt with Kiln",
-  "version": "26.3.0",
+  "version": "26.4.0",
   "publisher": "basaltproject",
   "license": "GPL-3.0-only",
   "repository": { "type": "git", "url": "https://github.com/BasaltProject/DevTools.git" },

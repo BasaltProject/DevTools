@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "org.basaltmc"
-version = providers.gradleProperty("pluginVersion").getOrElse("26.3.0")
+version = providers.gradleProperty("pluginVersion").getOrElse("26.4.0")
 
 kotlin {
     jvmToolchain(25)
